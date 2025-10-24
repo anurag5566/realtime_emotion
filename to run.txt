@@ -1,0 +1,3 @@
+cd C:\Users\user\Downloads\emotion_detection
+.venv\Scripts\activate
+python realtime_emotion.py
